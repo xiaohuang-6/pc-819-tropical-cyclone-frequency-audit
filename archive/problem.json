@@ -1,0 +1,71 @@
+{
+  "id": "PC-000819",
+  "no": 819,
+  "title": "Physical theory for the global annual number of tropical cyclones",
+  "summary": "Without calibrating to observations, what physical processes set global annual tropical-cyclone formation, and how does that rate depend on climate?",
+  "statement": "Tropical cyclones are rotating storms that form over warm oceans. In the satellite record, roughly 80\u201390 storms per year reach tropical-storm strength worldwide, with considerable variation among basins and seasons. What processes set this global mean rate of formation, and how does the rate depend on the climate? A predictive theory would derive the absolute rate from the supply of precursor disturbances, their chances of developing, or other physically constrained processes, without calibrating the rate to the observed global count.",
+  "field": "fluid_dynamics",
+  "sub": "geophysical-and-climate-flows",
+  "also": [
+    "interdisciplinary",
+    "statistical"
+  ],
+  "tags": [
+    "tropical dynamics",
+    "cyclogenesis simulations",
+    "statistical climatology"
+  ],
+  "type": "computational_prediction",
+  "status": "open",
+  "recently_solved": false,
+  "year": 2021,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-11-29",
+  "sources": [
+    {
+      "title": "Tropical Cyclone Frequency",
+      "venue": "Earth s Future",
+      "year": 2021,
+      "url": "https://doi.org/10.1029/2021ef002275",
+      "role": "posed"
+    },
+    {
+      "title": "A Toy Model for the Global Annual Number of Tropical Cyclones",
+      "venue": "Earth s Future",
+      "year": 2024,
+      "url": "https://doi.org/10.1029/2024ef004839",
+      "role": "restated as open"
+    },
+    {
+      "title": "Wikipedia contributors, \"List of unsolved problems in geoscience\", Wikipedia, The Free Encyclopedia (accessed 2026-11-29)",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience",
+      "role": "survey"
+    }
+  ],
+  "verification": "expert",
+  "settled": [
+    {
+      "text": "Shows how the inferred importance of precursor disturbance counts versus transition probabilities depends on the seed definition.",
+      "url": "https://texmex.mit.edu/pub/emanuel/PAPERS/Seeds_2022.pdf",
+      "locator": ""
+    },
+    {
+      "text": "Uses reanalyses and alternative tracking methods to argue for a historical global decline in tropical cyclones.",
+      "url": "https://www.nature.com/articles/s41558-022-01388-4",
+      "locator": ""
+    },
+    {
+      "text": "Reports a future decline in cyclogenesis in CMIP6 simulations, conditional on their forcing and event detection algorithm.",
+      "url": "https://www.nature.com/articles/s41612-026-01330-x",
+      "locator": ""
+    }
+  ],
+  "still_open": "What processes set this global mean rate of formation, and how does the rate depend on the climate?",
+  "still_open_source": {
+    "url": "https://doi.org/10.1029/2024ef004839",
+    "locator": "Abstract"
+  }
+}

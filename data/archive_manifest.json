@@ -1,0 +1,52 @@
+{
+  "problem": "PC-000819",
+  "archived_tasks": 4,
+  "cases_per_task": 2,
+  "reps_per_case": 2048,
+  "years_per_rep": 64,
+  "total_rows": 16384,
+  "omitted_scheduler_files": [
+    "run.sbatch",
+    "pack-*-PC-819-*.out",
+    "pack-*-PC-819-*.err"
+  ],
+  "omission_reason": "Omitted to avoid publishing cluster account/path metadata; original production invocation used g++ -O3 -march=znver3 -std=c++17 -fopenmp, 4 Slurm array tasks x 128 CPU threads, RUNS=4096, deadline 3300 s.",
+  "files": {
+    "solve.cpp": {
+      "bytes": 7125,
+      "sha256": "a1df37426c5b1daf8561c9ed97769072e86971a4162ad982e8331b6dfc6e1776"
+    },
+    "README.md": {
+      "bytes": 1303,
+      "sha256": "80a580beeb1edc4953f6eb77aafb785e2e4df8625a848da00041f622b9c2c461"
+    },
+    "problem.json": {
+      "bytes": 3004,
+      "sha256": "ccdd8e9ee28e8d218d3294cace75211e0bdab54f03931dac3a32008f284f0375"
+    },
+    "results_0.json.gz": {
+      "gz_bytes": 235631,
+      "gz_sha256": "cf2d9d7e73c753393476b5bf172d8fd101a1b2ee41017c2f0dc9c8739ee62758",
+      "uncompressed_bytes": 959822,
+      "uncompressed_sha256": "ce6ea6846dbb1fbdb9280d837b5e1e1a0b75c843cc0fb2010247a314e3825bee"
+    },
+    "results_1.json.gz": {
+      "gz_bytes": 248230,
+      "gz_sha256": "c38df48554673058295b476f87603f1be385909888c0c24a3142d57e88b0669f",
+      "uncompressed_bytes": 970454,
+      "uncompressed_sha256": "5cd3d680e792a16fd1bb53da5c5e872a874c6115153ee9bced8de8d60f74eb87"
+    },
+    "results_2.json.gz": {
+      "gz_bytes": 246076,
+      "gz_sha256": "96733b6960a1c4cee06213b8d6e94cafc21a298201ee58eb70788428a19a738e",
+      "uncompressed_bytes": 965071,
+      "uncompressed_sha256": "743c5d14475c8a273919b0a2a2842fe04c850d7e3f3adea94f511a45b9d66082"
+    },
+    "results_3.json.gz": {
+      "gz_bytes": 253597,
+      "gz_sha256": "5f14850f486346a21ea7540e8fc7e455c9de0a63bd341ff02ac4d6117708c6c7",
+      "uncompressed_bytes": 989163,
+      "uncompressed_sha256": "74397786ee79667d4ef5c827f3b007eba7379facac001836db862bfdfa0539bc"
+    }
+  }
+}

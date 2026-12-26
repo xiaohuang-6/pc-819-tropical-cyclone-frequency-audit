@@ -1,0 +1,82 @@
+{
+  "problem": "PC-000819",
+  "verified_access_date": "2026-12-26",
+  "sources": [
+    {
+      "id": "sobel2021",
+      "citation": "A. H. Sobel, A. A. Wing, S. J. Camargo, C. M. Patricola-DiRosario, G. A. Vecchi, C.-Y. Lee, and M. K. Tippett, Tropical Cyclone Frequency, Earth's Future 9(12), e2021EF002275 (2021).",
+      "doi": "10.1029/2021ef002275",
+      "access_method": "Crossref API and OpenAlex API (full metadata and abstract read directly)",
+      "key_verified_claims": [
+        "No accepted theory explains Earth's average annual TC number or how it changes with global warming.",
+        "Empirical genesis indices explain relative spatial/temporal variations, not absolute global value.",
+        "25-50 km global models project conflicting signs under warming (many decrease, some increase).",
+        "Precursor disturbances ('seeds') may exert an independent influence beyond large-scale environment."
+      ]
+    },
+    {
+      "id": "zhou2024",
+      "citation": "Y. Zhou and Y. Lin, A Toy Model for the Global Annual Number of Tropical Cyclones, Earth's Future 12(11), e2024EF004839 (2024).",
+      "doi": "10.1029/2024ef004839",
+      "access_method": "Crossref API, OpenAlex API, and Semantic Scholar API (full metadata and abstract read directly)",
+      "key_verified_claims": [
+        "Global annual TC count remained stable at ~90 over past decades.",
+        "Post-TC hostile environment (atmospheric drying, stabilization, oceanic cooling) inhibits subsequent genesis.",
+        "Spatiotemporal packing scaling using MDR area, recovery time, and influencing radius yields ~100 TCs/yr for 2-3 week recovery time.",
+        "Suggests warming might yield fewer TCs due to increased TC size and longer recovery times."
+      ]
+    },
+    {
+      "id": "emanuel2022",
+      "citation": "K. Emanuel, Tropical Cyclone Seeds, Transition Probabilities, and Genesis, J. Climate 35(11), 3557-3566 (2022).",
+      "doi": "10.1175/JCLI-D-21-0922.1",
+      "url": "https://texmex.mit.edu/pub/emanuel/PAPERS/Seeds_2022.pdf",
+      "access_method": "Full 10-page open-access PDF downloaded and inspected directly",
+      "key_verified_claims": [
+        "Eq. (1): n_tc = n_s * P_2 = n_c * P_1 * P_2; partitioning depends on seed definition (Fig. 2).",
+        "Weak-seed simulation: 205 seeds/month constant seeding, initial 10 kt circular wind; deterioration from 10 to 20 kt.",
+        "Footnote 1 (p. 3558): cites Knutson et al. (2020) max ~-30% for 2 K warming, scaled to ~-8% for 0.5 K (1980-2020), reporting 9% detection probability at p < 0.05 over 41 yr starting at 90 storms with Poisson noise.",
+        "Appendix A Eqs. (A1)-(A3): compares Hsieh et al. (2020) GPI_H and Emanuel (2010) GPI_E under WTG.",
+        "Appendix B Eqs. (B1)-(B9): equilibrium TC-World spacing D ~ sqrt(eps * L_v * q_b) / f matches Riccati outer radius r_o ~ (V_p/f) * sqrt(2 C_D V_p / w_rad) via entropy-dissipation balance."
+      ],
+      "printed_crossref_typo": {
+        "location": "p. 3565, Appendix B, line following Eq. (B8)",
+        "printed_text": "Now if I substitute (B7) and (B8) into (B6) and then substitute the resulting expression for w_rad into (B5), the latter becomes",
+        "correction": "Should refer to Eq. (B4) (the outer-radius scaling containing w_rad), not Eq. (B5) (the thermodynamic balance w_rad ds/dz = dF_rad/dz)."
+      },
+      "verbatim_threshold_inconsistency_note": {
+        "location": "p. 3560, Section 2, paragraph 3 vs paragraph 5",
+        "note": "Control retains storms with maximum ground-relative wind speed >= 40 kt, whereas Fig. 1 compares lifetime maximum ground-relative surface winds in excess of 35 kt."
+      }
+    },
+    {
+      "id": "chand2022",
+      "citation": "S. S. Chand et al., Declining tropical cyclone frequency under global warming, Nature Climate Change 12(7), 655-661 (2022).",
+      "doi": "10.1038/s41558-022-01388-4",
+      "access_method": "Crossref API and OpenAlex API (full metadata and abstract read directly; publisher HTML returned HTTP 503)",
+      "key_verified_claims": [
+        "Reconstructed long-term proxy from 20CR (assimilating sea-level pressure only) plus high-res model experiments show declining 20th-century global and regional annual TC numbers.",
+        "Consistent with 20th-century weakening of Hadley and Walker circulations."
+      ]
+    },
+    {
+      "id": "zhao2026",
+      "citation": "K. Zhao, H. Zhao, P. J. Klotzbach, L. Wu, C. Wang, and J. Cao, Anthropogenic warming projected to drive a decline in global tropical cyclone frequency in CMIP6 simulations, npj Climate and Atmospheric Science 9(1), 58 (2026).",
+      "doi": "10.1038/s41612-026-01330-x",
+      "access_method": "Crossref API and OpenAlex API (full metadata and abstract read directly; publisher HTML returned HTTP 503)",
+      "key_verified_claims": [
+        "26 CMIP6 models under SSP5-8.5 project a 2-10% global TC frequency decline by the late 21st century.",
+        "Driven by El Nino-like SST warming weakening Walker circulation and reduced interhemispheric contrast dampening cross-equatorial Hadley circulation."
+      ]
+    },
+    {
+      "id": "wikipedia_geoscience",
+      "citation": "Wikipedia contributors, List of unsolved problems in geoscience, rev. 1380972143.",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience",
+      "access_method": "MediaWiki API (revision wikitext read directly)",
+      "key_verified_claims": [
+        "Lists 'Why do we have the number of tropical cyclones that we do?' citing Sobel et al. (2021)."
+      ]
+    }
+  ]
+}

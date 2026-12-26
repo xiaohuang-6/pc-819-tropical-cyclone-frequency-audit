@@ -1,0 +1,39 @@
+{
+  "archive_meta": [
+    {
+      "problem": "PC-819",
+      "task": 0,
+      "requested": 4096,
+      "failed": 0,
+      "emitted": 4096
+    },
+    {
+      "problem": "PC-819",
+      "task": 1,
+      "requested": 4096,
+      "failed": 0,
+      "emitted": 4096
+    },
+    {
+      "problem": "PC-819",
+      "task": 2,
+      "requested": 4096,
+      "failed": 0,
+      "emitted": 4096
+    },
+    {
+      "problem": "PC-819",
+      "task": 3,
+      "requested": 4096,
+      "failed": 0,
+      "emitted": 4096
+    }
+  ],
+  "archive_rows_total": 16384,
+  "replayed_rows": 256,
+  "exact_value_matches": 256,
+  "max_abs_seed_err": 0.0,
+  "max_abs_storm_err": 0.0,
+  "max_abs_delay_err": 0.0,
+  "note": "Exact setprecision(9) value replay across first 32 reps of all 8 control cases (256 full 64-year runs)."
+}
